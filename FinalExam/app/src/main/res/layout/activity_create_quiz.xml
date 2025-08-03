@@ -1,0 +1,419 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Toolbar at top -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:id="@+id/layoutQuizDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Section: Basic Quiz Details -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Basic Quiz Details"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:paddingBottom="4dp" />
+
+            <!-- Quiz Title -->
+            <EditText
+                android:id="@+id/etQuizTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Quiz Title"
+                android:inputType="text" />
+
+            <!-- Subject Spinner -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select Subject"
+                android:paddingTop="8dp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/subject_spinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Instructions -->
+            <EditText
+                android:id="@+id/etQuizInstructions"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:hint="Quiz Instructions"
+                android:gravity="top"
+                android:inputType="textMultiLine"
+                android:minLines="5" />
+
+            <!-- Section: Options -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Options"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:paddingTop="16dp"
+                android:paddingBottom="4dp" />
+
+            <CheckBox
+                android:id="@+id/cbShuffleAnswers"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Shuffle Answers?" />
+
+            <!-- Time Limit -->
+            <CheckBox
+                android:id="@+id/cbTimeLimit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Time Limit?" />
+
+
+
+            <LinearLayout
+                android:id="@+id/layoutTimeLimit"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:visibility="gone">
+
+                <EditText
+                    android:id="@+id/etTimeLimit"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="Minutes"
+                    android:inputType="number"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutPassingMarks"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:paddingTop="16dp"
+                android:paddingBottom="4dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Passing %"
+                    android:textStyle="bold"
+                    android:textSize="16sp" />
+
+                <EditText
+                    android:id="@+id/etPassingPercentage"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="e.g. 40"
+                    android:inputType="number"
+                    android:maxLines="1" />
+            </LinearLayout>
+
+            <!-- Allow Multiple Attempts -->
+            <CheckBox
+                android:id="@+id/cbMultipleAttempts"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Allow Multiple Attempts?" />
+
+            <LinearLayout
+                android:id="@+id/layoutMultipleAttempts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <EditText
+                    android:id="@+id/etMaxAttempts"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Number of Attempts"
+                    android:inputType="number" />
+
+                <Spinner
+                    android:id="@+id/spinnerScoreStrategy"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:entries="@array/score_strategies" />
+            </LinearLayout>
+
+            <!-- Section: Student Response Visibility -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Student Response Visibility"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:paddingTop="16dp"
+                android:paddingBottom="4dp" />
+
+            <CheckBox
+                android:id="@+id/cbSeeResponses"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Let Students See Their Quiz Responses?" />
+
+            <LinearLayout
+                android:id="@+id/layoutSeeCorrectAnswersGroup"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone">
+
+                <CheckBox
+                    android:id="@+id/cbSeeCorrectAnswers"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Let Students See Correct Answers?" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <EditText
+                        android:id="@+id/etShowCorrectAt"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="Show Correct Answers At"
+                        android:focusable="false" />
+
+                    <TextView
+                        android:id="@+id/tvClearShowCorrect"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Clear"
+                        android:textColor="@android:color/holo_blue_dark"
+                        android:paddingStart="8dp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <EditText
+                        android:id="@+id/etHideCorrectAt"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="Hide Correct Answers At"
+                        android:focusable="false" />
+
+                    <TextView
+                        android:id="@+id/tvClearHideCorrect"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Clear"
+                        android:textColor="@android:color/holo_blue_dark"
+                        android:paddingStart="8dp" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Section: Navigation Settings -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Navigation Settings"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:paddingTop="16dp"
+                android:paddingBottom="4dp" />
+
+            <CheckBox
+                android:id="@+id/cbOneQuestionAtATime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Show One Question at a Time?" />
+
+            <CheckBox
+                android:id="@+id/cbLockQuestionAfterAnswer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lock Question After Answering?"
+                android:visibility="gone" />
+
+            <!-- Section: Quiz Restrictions -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Quiz Restrictions"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:paddingTop="16dp"
+                android:paddingBottom="4dp" />
+
+            <CheckBox
+                android:id="@+id/cbRequireAccessCode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Require an Access Code?" />
+
+            <LinearLayout
+                android:id="@+id/layoutAccessCode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:paddingStart="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Required Access Code"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/etAccessCode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter Access Code" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="e.g. QUIZ2025"
+                    android:textColor="#888888"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- Assign To Section -->
+            <TextView
+                android:id="@+id/tvAssignToLabel"
+                android:text="Assign To"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <LinearLayout
+                android:id="@+id/layoutAssignTo"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- ListView with checkboxes for students -->
+                <ListView
+                    android:id="@+id/lvStudents"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:layout_marginBottom="8dp"
+                    android:layout_marginTop="8dp"
+                    android:divider="@android:color/darker_gray"
+                    android:dividerHeight="1dp"
+                    android:nestedScrollingEnabled="false"
+                    android:choiceMode="multipleChoice"
+                    android:scrollbars="vertical" />
+
+
+                <!-- Select All Button -->
+                <Button
+                    android:id="@+id/btnSelectAll"
+                    android:text="Select All"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" />
+
+                <!-- Available From Label -->
+                <TextView
+                    android:id="@+id/tvAvailableFromLabel"
+                    android:text="Available From"
+                    android:layout_marginTop="12dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <!-- Available From Date Picker -->
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <EditText
+                        android:id="@+id/etAvailableFrom"
+                        android:layout_weight="1"
+                        android:focusable="false"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content" />
+                    <TextView
+                        android:id="@+id/clearAvailableFrom"
+                        android:text="Clear"
+                        android:textColor="@color/holo_red_dark"
+                        android:padding="8dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+
+                <!-- Due Date Label -->
+                <TextView
+                    android:id="@+id/tvDueDateLabel"
+                    android:text="Due Date"
+                    android:layout_marginTop="8dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <!-- Due Date Picker -->
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <EditText
+                        android:id="@+id/etDueDate"
+                        android:layout_weight="1"
+                        android:focusable="false"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content" />
+                    <TextView
+                        android:id="@+id/clearDueDate"
+                        android:text="Clear"
+                        android:textColor="@color/holo_red_dark"
+                        android:padding="8dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+            <Button
+                android:id="@+id/btnNext"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Next"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="24dp"
+                android:layout_marginHorizontal="16dp"
+                android:backgroundTint="@color/purple"
+                android:textColor="@android:color/white" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

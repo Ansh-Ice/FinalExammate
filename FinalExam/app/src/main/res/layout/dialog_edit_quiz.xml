@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <EditText
+            android:id="@+id/etQuizTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Quiz Title"
+            android:inputType="text" />
+
+        <!-- Instructions -->
+        <EditText
+            android:id="@+id/etQuizInstructions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Instructions"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:gravity="top|start"
+            android:paddingTop="8dp" />
+
+        <CheckBox
+            android:id="@+id/cbShuffleAnswers"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Shuffle Answers?" />
+
+        <!-- Passing Percentage (Read-only) -->
+        <EditText
+            android:id="@+id/etPassingPercentage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Passing %"
+            android:inputType="number"
+            android:enabled="false"
+            android:paddingTop="8dp" />
+
+        <!-- Time Limit Option -->
+        <CheckBox
+            android:id="@+id/cbTimeLimit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Set Time Limit" />
+
+        <LinearLayout
+            android:id="@+id/layoutTimeLimit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <EditText
+                android:id="@+id/etTimeLimit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Time Limit (minutes)"
+                android:inputType="number" />
+        </LinearLayout>
+
+        <!-- Multiple Attempts Option -->
+        <CheckBox
+            android:id="@+id/cbMultipleAttempts"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Allow Multiple Attempts" />
+
+        <LinearLayout
+            android:id="@+id/layoutMultipleAttempts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <EditText
+                android:id="@+id/etMaxAttempts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Max Attempts"
+                android:inputType="number" />
+
+            <Spinner
+                android:id="@+id/spinnerScoreStrategy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <!-- View Responses -->
+        <CheckBox
+            android:id="@+id/cbSeeResponses"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Allow Viewing Responses" />
+
+        <!-- View Correct Answers Group -->
+        <LinearLayout
+            android:id="@+id/layoutSeeCorrectAnswersGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <CheckBox
+                android:id="@+id/cbSeeCorrectAnswers"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Allow Viewing Correct Answers" />
+
+            <EditText
+                android:id="@+id/etShowCorrectAt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Show Correct Answers At"
+                android:focusable="false"
+                android:clickable="true"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvClearShowCorrect"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Clear"
+                android:textColor="@android:color/holo_red_dark"
+                android:visibility="gone"
+                android:paddingBottom="4dp" />
+
+            <EditText
+                android:id="@+id/etHideCorrectAt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Hide Correct Answers At"
+                android:focusable="false"
+                android:clickable="true"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvClearHideCorrect"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Clear"
+                android:textColor="@android:color/holo_red_dark"
+                android:visibility="gone"
+                android:paddingBottom="8dp" />
+        </LinearLayout>
+
+        <!-- One Question At A Time -->
+        <CheckBox
+            android:id="@+id/cbOneQuestionAtATime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Show One Question At A Time" />
+
+        <!-- Lock Question -->
+        <CheckBox
+            android:id="@+id/cbLockQuestionAfterAnswer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lock Question After Answering"
+            android:visibility="gone" />
+
+        <!-- Access Code -->
+        <CheckBox
+            android:id="@+id/cbRequireAccessCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Require Access Code" />
+
+        <LinearLayout
+            android:id="@+id/layoutAccessCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <EditText
+                android:id="@+id/etAccessCode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Access Code"
+                android:inputType="textPassword" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

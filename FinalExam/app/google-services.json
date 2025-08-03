@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "145031234061",
+    "project_id": "final-examate",
+    "storage_bucket": "final-examate.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:145031234061:android:83d7ed08adaeb7f2990b44",
+        "android_client_info": {
+          "package_name": "com.example.finalexam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "145031234061-i0as9di4vofij2j1nn9nr3dspqtrk7c7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.finalexam",
+            "certificate_hash": "ada01abdd4f67f22e4d965119dfdea0f3f6bb9b6"
+          }
+        },
+        {
+          "client_id": "145031234061-8c4mrp0ip380ei35420s16fn5fjukhcn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDV77IWuVlpc1RVEO6wVN-sz2f3KSrnQfU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "145031234061-8c4mrp0ip380ei35420s16fn5fjukhcn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

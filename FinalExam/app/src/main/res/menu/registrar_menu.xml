@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/addinstitute"
+        android:title="Add Institute"
+        android:icon="@android:drawable/ic_input_add"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/removeinstitute"
+        android:title="Remove Institute"
+        android:icon="@android:drawable/ic_input_delete"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/adddirector"
+        android:title="Add Director"
+        android:icon="@android:drawable/ic_menu_add"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/removedirector"
+        android:title="Remove Director"
+        android:icon="@android:drawable/ic_menu_delete"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/logout"
+        android:title="Log Out"
+        android:icon="@android:drawable/ic_menu_close_clear_cancel"
+        app:showAsAction="never" />
+
+</menu>

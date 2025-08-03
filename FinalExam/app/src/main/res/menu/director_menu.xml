@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <!-- Dashboard -->
+      
+        <!-- Add Course -->
+        <item
+            android:id="@+id/add_course"
+            android:icon="@android:drawable/ic_menu_add"
+            android:title="Add Course"
+            android:tint="@android:color/white" />
+
+        <!-- Remove Course -->
+        <item
+            android:id="@+id/remove_course"
+            android:icon="@android:drawable/ic_menu_delete"
+            android:title="Remove Course"
+            android:tint="@android:color/white" />
+
+        <!-- Add Subject -->
+        <item
+            android:id="@+id/add_subject"
+            android:icon="@android:drawable/ic_menu_add"
+            android:title="Add Subject"
+            android:tint="@android:color/white" />
+
+        <!-- Remove Subject -->
+        <item
+            android:id="@+id/remove_subject"
+            android:icon="@android:drawable/ic_menu_delete"
+            android:title="Remove Subject"
+            android:tint="@android:color/white" />
+
+        <!-- Add Faculty -->
+        <item
+            android:id="@+id/add_faculty"
+            android:icon="@android:drawable/ic_menu_add"
+            android:title="Add Faculty"
+            android:tint="@android:color/white" />
+
+        <!-- Allocate Subject to Faculty -->
+        <item
+            android:id="@+id/alocate"
+            android:icon="@android:drawable/ic_menu_share"
+            android:title="Allocate Subject to Faculty"
+            android:tint="@android:color/white" />
+
+        <!-- Remove Faculty -->
+        <item
+            android:id="@+id/remove_faculty"
+            android:icon="@android:drawable/ic_menu_delete"
+            android:title="Remove Faculty"
+            android:tint="@android:color/white" />
+
+        <!-- Quiz Reports -->
+        <item
+            android:id="@+id/report_quizzes"
+            android:icon="@android:drawable/ic_menu_report_image"
+            android:title="Quiz Reports"
+            android:tint="@android:color/white" />
+
+        <!-- Profile -->
+        <item
+            android:id="@+id/profile"
+            android:icon="@drawable/profile"
+            android:title="Profile"
+            android:tint="@android:color/white" />
+
+        <!-- Logout -->
+        <item
+            android:id="@+id/logout"
+            android:icon="@android:drawable/ic_menu_close_clear_cancel"
+            android:title="Logout"
+            android:tint="@android:color/white" />
+
+    </group>
+</menu>

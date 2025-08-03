@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple">#8692f7</color>
+    <color name="darkpurple">#8F00FF</color>
+    <color name="gre">#D3D3D3</color>
+    <color name="neviblue">#000080</color>
+    <color name="blue">#0000FF</color>
+    <color name="material_dynamic_primary0">#6200EE</color>  <!-- Example -->
+    <color name="bottom_icon_tint">#FF000000</color> <!-- white icons -->
+    <color name="colorPrimary">#9C27B0</color> <!-- FAB purple -->
+    <color name="light_purple">#D6A3E3</color> <!-- Example light purple color -->
+    <color name="bottom_bar_bg">#F0F0F3</color> <!-- Soft neutral gray -->
+    <color name="fab_color">#6C4AB6</color>     <!-- Classy purple for FAB -->
+    <color name="icon_tint">#333333</color>     <!-- Dark gray for icons -->
+    <color name="icon_tint_selected">#6C4AB6</color> <!-- Selected icon tint -->
+<color name="pastel_red">#FF8A80</color>
+<color name="pastel_blue">#82B1FF</color>
+<color name="pastel_green">#A5D6A7</color>
+<color name="pastel_yellow">#FFF59D</color>
+<color name="pastel_purple">#CE93D8</color>
+<color name="pastel_orange">#FFCC80</color>
+<color name="solid_red">#E53935</color>
+<color name="solid_blue">#1E88E5</color>
+<color name="solid_green">#43A047</color>
+<color name="solid_orange">#FB8C00</color>
+<color name="solid_purple">#8E24AA</color>
+<color name="solid_teal">#00897B</color>
+
+<color name="dark_primary">#BB86FC</color>
+<color name="light_primary">#6750A4</color>
+<color name="light_background">#FFFFFF</color>
+
+<!-- Dark Theme Colors -->
+<color name="your_dark_primary">#BB86FC</color>
+
+
+        <color name="holo_red_dark">#D32F2F</color>
+        <color name="background_soft">#F5F5F5</color> <!-- Soft light gray -->
+        <color name="card_bg">#FFFFFF</color> <!-- Card white -->
+        <color name="text_primary">#212121</color>
+        <color name="correct_green">#4CAF50</color>
+        <color name="incorrect_red">#F44336</color>
+        <color name="correctGreen">#2E7D32</color> <!-- soft green -->
+
+
+</resources>

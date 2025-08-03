@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <EditText
+        android:id="@+id/director_name"
+        android:layout_width="match_parent"
+        android:layout_height="51dp"
+        android:hint="Director Name"
+        android:layout_marginBottom="10dp"
+        android:inputType="textPersonName" />
+
+    <EditText
+        android:id="@+id/director_email"
+        android:layout_width="match_parent"
+        android:layout_height="51dp"
+        android:hint="Director Email"
+        android:layout_marginBottom="10dp"
+        android:inputType="textEmailAddress" />
+
+    <Spinner
+        android:id="@+id/institute_spinner"
+        android:layout_width="match_parent"
+        android:layout_height="51dp"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btn_add_director"
+        android:layout_width="match_parent"
+        android:layout_height="51dp"
+        android:text="Add Director"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp" />
+
+
+
+
+
+</LinearLayout>

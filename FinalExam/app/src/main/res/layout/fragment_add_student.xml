@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Student Name -->
+    <TextView
+        android:id="@+id/tv_student_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Student Name"
+        android:textSize="16sp"
+        android:textColor="#000"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/student_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter student name"
+        android:inputType="textPersonName"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Student Email -->
+    <TextView
+        android:id="@+id/tv_student_email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Student Email"
+        android:textSize="16sp"
+        android:textColor="#000"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/student_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter student email"
+        android:inputType="textEmailAddress"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Institute Spinner -->
+    <TextView
+        android:id="@+id/tv_institute"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Institute"
+        android:textSize="16sp"
+        android:textColor="#000"
+        android:layout_marginBottom="8dp"/>
+
+    <Spinner
+        android:id="@+id/institute_spinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Course Spinner -->
+    <TextView
+        android:id="@+id/tv_course"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Course"
+        android:textSize="16sp"
+        android:textColor="#000"
+        android:layout_marginBottom="8dp"/>
+
+    <Spinner
+        android:id="@+id/course_spinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Semester Spinner -->
+    <TextView
+        android:id="@+id/tv_semester"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Semester"
+        android:textSize="16sp"
+        android:textColor="#000"
+        android:layout_marginBottom="8dp"/>
+
+    <Spinner
+        android:id="@+id/semester_spinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Add Student Button -->
+    <Button
+        android:id="@+id/btn_add_student"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Student"
+        android:textColor="#fff"
+        android:background="@color/colorPrimary"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Upload CSV Button -->
+    <Button
+        android:id="@+id/btn_upload_csv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Upload CSV"
+        android:textColor="#fff"
+        android:background="@color/colorPrimary"/>
+
+</LinearLayout>

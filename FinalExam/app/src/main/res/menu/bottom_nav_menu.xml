@@ -1,0 +1,29 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_subjects"
+        android:icon="@drawable/open_book"
+        android:title="Subjects" />
+
+    <item
+        android:id="@+id/nav_calendar"
+        android:icon="@drawable/calendar"
+        android:title="Calendar" />
+
+    <!-- Dummy item to create space under FAB -->
+    <item
+        android:id="@+id/empty_space"
+        android:enabled="false"
+        android:icon="@drawable/ic_blank"
+        android:title=""
+        android:checkable="false" />
+
+    <item
+        android:id="@+id/nav_todo"
+        android:icon="@drawable/to_do_list"
+        android:title="To-Do" />
+
+    <item
+        android:id="@+id/nav_question_bank"
+        android:icon="@drawable/question_and_answer"
+        android:title="QBank" />
+</menu>

@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/subject_detail_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/empty_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No quizzes available for this subject."
+            android:textAppearance="?android:textAppearanceMedium"/>
+    </LinearLayout>
+
+    <ListView
+        android:id="@+id/quiz_list_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <Button
+        android:id="@+id/btn_create_quiz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create New Quiz"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>
